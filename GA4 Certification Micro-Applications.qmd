@@ -1,0 +1,53 @@
+---
+title: "GA4 Certification Micro-Applications Part 5"
+author: "Briana Maximino"
+date: "March 13,2026"
+format: 
+  html: 
+    toc: true
+    toc-depth: 4
+    number-sections: false
+    code-link: true
+    embed-resources: true
+editor: visual
+execute: 
+  freeze: auto
+---
+
+#### 1) Proof of completion
+
+![](certificate.png)
+
+#### 2 ) Exam Reflection
+
+![](exam%20score.png)
+
+**Top 3 topics that were most challenging** 
+
+-   Understanding the difference between metrics and dimensions
+
+-   Knowing where things are located in GA4 like Reports vs Explore vs Admin
+
+-   Cross device tracking and how User-ID works
+
+**Two question I could redo**
+
+-   What exactly is a metric? I am getting a little confused between the type of data and the actual numbers that are being measured.
+
+-   I also have another question about the report sections, in Google Analytics 4 on how to find the ready made insights cards in Google Analytics 4 reports
+
+**CEP connection**
+
+From this exam I learned that I need to be clearer when choosing what data I measure in my CEP project. I will make sure I separate things like device or source from things like users or engagement. For example I will make sure device and source are separate, from users and engagement. I will also try to look at how users move across devices because that can really change how we understand behavior.This will help me make analysis and clearer marketing recommendations for my CEP project and also help me understand my users better.
+
+#### 3) GA4 “readiness check” - Demo Account
+
+**KPI:** Engagement rate
+
+**Supporting report/exploration:**\
+Engagement overview report
+
+**Explanation:**\
+I chose engagement rate as my KPI because it shows how users interact with the website and if they are actually interested in the content. The engagement overview report supports this because it provides insights on user activity like views, events, and engagement time. This helps understand user behavior better and supports making stronger marketing strategy decisions.
+
+![](Engagement.png)
